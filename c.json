@@ -1,0 +1,16 @@
+
+{
+    "C Main Starter": {
+        "prefix": "cmain",
+        "body": [
+            "#include <stdio.h>",
+            "",
+            "int main(void) {",
+            "\tprintf(\"Hello, World.\\n\");",
+            "\t$0",
+            "\treturn 0;",
+            "}"
+        ],
+        "description": "Create a basic C program"
+    }
+}
